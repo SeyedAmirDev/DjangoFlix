@@ -1,0 +1,33 @@
+- Videos
+  - Long Videos (movies)
+  - Short Videos
+  - Playlists -> list of movies
+  - Seasons -> Playlists of Playlists
+- Categories
+    - Action, Comedy
+- Tags
+  - Action, Comedy, Drama, Action-come dy, Live Studio Audience
+- User Ratings
+  - 1-5 Star Rating
+  - Prepares our system for machine learning
+- Search
+  - Titles
+  - Descriptions
+  - Tags
+
+# Future Items
+    - User Registration
+    - Javascript UI / Front Library
+    - Django Rest Framework (API)
+    - Recommende[.gitignore](.gitignore)r
+        - Collaborative Filtering With Machine Learning
+    - Elasticsearch (robust search engine)
+    - Video Analytics & Watch History
+    - Video hosts API
+        - vimeo, youtube
+        - Open Source options (ffmpeg)
+    - API Driven Video Details
+        - Cast Members (actors, directors)
+        - Realese Year
+    - Payments Integration
+        - Stripe / Braintree / Crypto
